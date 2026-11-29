@@ -270,7 +270,9 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                         idArray = [];
                         for (k=0; k<data3[data3.length-1].seasonData[awayIndex].lineup.length; k++) {idArray.push(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)}
                       console.log(idArray)
-                      for (k=0;k<idArray.length;k++) {}
+                      for (k=0;k<idArray.length;k++) {for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {
+                        if (idArray.includes(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)) {}
+                      }}
                       } // end second condition if
                       }} // end away j loop                      
                      } // end else add me statement                     
