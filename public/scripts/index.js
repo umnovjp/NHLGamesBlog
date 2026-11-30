@@ -246,7 +246,33 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
 
                             // const seasonDataObject = {playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, fiveOnFive: , PP: PPArray, 
                             //    PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray}
-                            fiveOnFiveArray=[], PPArray=[]; PKArray=[]; specialTeamsArray=[]; fiveOnSixArray=[]; sixOnFiveArray=[]; overtimeArray=[]
+                            // fiveOnFiveArray=[], PPArray=[]; PKArray=[]; specialTeamsArray=[]; fiveOnSixArray=[]; sixOnFiveArray=[]; overtimeArray=[]
+                            // GP=data3[data3.length-1].seasonData[awayIndex].lineup[l].GP+1
+                            // for (m=0;m<2;m++) {
+                            //   // seasonDataObject = {playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, fiveOnFive[m]: fullLineup[1][k].fiveOnFive[m] + data3[data3.length-1].seasonData[awayIndex].lineup.fiveOnFive[m]}
+                            //     fiveOnFiveArray.push(fullLineup[1][k].fiveOnFive[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].fiveOnFive[m]);
+                            //     PPArray.push(fullLineup[1][k].PP[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].PP[m])
+                            //     PKArray.push(fullLineup[1][k].PK[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].PK[m])
+                            //     specialTeamsArray.push(fullLineup[1][k].specialTeams[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].specialTeams[m])
+                            //     fiveOnSixArray.push(fullLineup[1][k].FiveOnSix[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].FiveOnSix[m])
+                            //     sixOnFiveArray.push(fullLineup[1][k].SixOnFive[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].SixOnFive[m])
+                            //     overtimeArray.push(fullLineup[1][k].overtime[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].overtime[m])                                                                
+                            //   }
+                            // const seasonDataObject = { playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, number: fullLineup[1][k].number, fiveOnFive: fiveOnFiveArray, PP: PPArray, 
+                            //   PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
+                            //   seasonData[awayIndex].lineup.push(seasonDataObject);
+                            // // fullLineup[x] format: {playerId: X, teamId: Y, position: Z, number: A, fiveOnFive: [B,C], PP: [D,E], PK: [F,G], specialTeams: [H.I], FiveOnSix: [J,K], SixOnFive: [L,M], overtime: [O,p]}
+                            // console.log('seasonDataObject', seasonDataObject, 'tempIndex', tempIndex)
+                          }} if (tempIndex===0) { console.log('new player');
+                            seasonData[awayIndex].lineup.push(fullLineup[1][k])}
+                        } // end k loop that I will rewrite
+                      
+                        idArray = [];
+                        for (k=0; k<data3[data3.length-1].seasonData[awayIndex].lineup.length; k++) {idArray.push(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)}
+                      console.log(idArray)
+                      for (k=0;k<idArray.length;k++) {for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {
+                        if (idArray.includes(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)) {
+                          fiveOnFiveArray=[], PPArray=[]; PKArray=[]; specialTeamsArray=[]; fiveOnSixArray=[]; sixOnFiveArray=[]; overtimeArray=[]
                             GP=data3[data3.length-1].seasonData[awayIndex].lineup[l].GP+1
                             for (m=0;m<2;m++) {
                               // seasonDataObject = {playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, fiveOnFive[m]: fullLineup[1][k].fiveOnFive[m] + data3[data3.length-1].seasonData[awayIndex].lineup.fiveOnFive[m]}
@@ -260,22 +286,12 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                               }
                             const seasonDataObject = { playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, number: fullLineup[1][k].number, fiveOnFive: fiveOnFiveArray, PP: PPArray, 
                               PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
-                              seasonData[awayIndex].lineup.push(seasonDataObject);
-                            // fullLineup[x] format: {playerId: X, teamId: Y, position: Z, number: A, fiveOnFive: [B,C], PP: [D,E], PK: [F,G], specialTeams: [H.I], FiveOnSix: [J,K], SixOnFive: [L,M], overtime: [O,p]}
-                            console.log('seasonDataObject', seasonDataObject, 'tempIndex', tempIndex)
-                          }} if (tempIndex===0) { console.log('new player');
-                            seasonData[awayIndex].lineup.push(fullLineup[1][k])}
-                        } // end k loop that I will rewrite
-                      
-                        idArray = [];
-                        for (k=0; k<data3[data3.length-1].seasonData[awayIndex].lineup.length; k++) {idArray.push(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)}
-                      console.log(idArray)
-                      for (k=0;k<idArray.length;k++) {for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {
-                        if (idArray.includes(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)) {}
-                      }}
+                              seasonData[awayIndex].lineup.push(seasonDataObject);}
+                      }} // end k,l loops
+                      console.log(seasonData[awayIndex].lineup)
                       } // end second condition if
-                      }} // end away j loop                      
-                     } // end else add me statement                     
+                      }} // end away j loop  
+                     } // end else add me statement
                                        
                   goalType7=[];
                   for (j=0;j<goalTime2[0].length;j++) { goalType7.push(goalType6[4*goalTime2[1].indexOf(goalTime2[0][j])+1], goalType6[4*goalTime2[1].indexOf(goalTime2[0][j])+2], goalType6[4*goalTime2[1].indexOf(goalTime2[0][j])+3]) }
