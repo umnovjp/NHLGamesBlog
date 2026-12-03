@@ -287,10 +287,10 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                             const seasonDataObject = { playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, number: fullLineup[1][k].number, fiveOnFive: fiveOnFiveArray, PP: PPArray, 
                               PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
                               console.log(seasonDataObject)
-                              // seasonData[awayIndex].lineup.push(seasonDataObject)
+                             seasonData[awayIndex].lineup.push(seasonDataObject)
                             }
                               
-                           seasonData[awayIndex].lineup.push(seasonDataObject)
+                           // seasonData[awayIndex].lineup.push(seasonDataObject)
                       }
                     
                     } // end k,l loops
