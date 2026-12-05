@@ -129,9 +129,7 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                     for (k=0;k<data.rosterSpots.length;k++) {if (data.rosterSpots[k].playerId===data1.data[j].playerId) { onIceArray.push(data.rosterSpots[k].teamId, data.rosterSpots[k].sweaterNumber, shiftStartSeconds, shiftEndSeconds);
                   }}} // end if and end k loop
                     } // end j loop
-                    // console.log(whoScored, goalTimeSecondsAbsolute)
                     // onIceArray structure: newGoal string follows by time of the goal in seconds, teamId, sweaterNumber, shiftSratSeconds, shiftEndSeconds
-                    // game vs BUF on 04/15/26 is example of a game with multiple SO goals/ Score was 3:3 but shootout was 3:2 Stars
                     const goalType = [[],[]];
                     goalType[0].push(data.homeTeam.id); goalType[1].push(data.awayTeam.id);
                     const lastIndexOfOnIceArray = onIceArray.lastIndexOf('newGoal'); // that is wrong when a goal is scored in shootout but started working on that
@@ -240,12 +238,15 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                         for (k=0;k<fullLineup[1].length;k++) {seasonData[awayIndex].lineup.push(fullLineup[1][k])}}
                         else if (data3[data3.length-1].seasonData[awayIndex].lineup.length>0) { // this loop runs if this is not first game of the season therefore array has some elements 
                           
+                        idArray = [];
+                        for (k=0; k<data3[data3.length-1].seasonData[awayIndex].lineup.length; k++) {idArray.push(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)}
+
                           for (k=0;k<fullLineup[1].length;k++) { tempIndex=0;
                           for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {if (fullLineup[1][k].playerId===data3[data3.length-1].seasonData[awayIndex].lineup[l].playerId) { tempIndex=1
                             console.log('fullLineup this game', fullLineup[1][k], 'exists already', data3[data3.length-1].seasonData[awayIndex].lineup[l] )
 
                             fiveOnFiveArray=[], PPArray=[]; PKArray=[]; specialTeamsArray=[]; fiveOnSixArray=[]; sixOnFiveArray=[]; overtimeArray=[];
-                            for (m=0;m<2;m++) {
+                            for (m=0;m<2;m++) { // m is goal for or against
                               // seasonDataObject = {playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, fiveOnFive[m]: fullLineup[1][k].fiveOnFive[m] + data3[data3.length-1].seasonData[awayIndex].lineup.fiveOnFive[m]}
                                 fiveOnFiveArray.push(fullLineup[1][k].fiveOnFive[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].fiveOnFive[m]);
                                 PPArray.push(fullLineup[1][k].PP[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].PP[m])
@@ -279,14 +280,11 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                             //   PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
                             //   seasonData[awayIndex].lineup.push(seasonDataObject);
                             // // fullLineup[x] format: {playerId: X, teamId: Y, position: Z, number: A, fiveOnFive: [B,C], PP: [D,E], PK: [F,G], specialTeams: [H.I], FiveOnSix: [J,K], SixOnFive: [L,M], overtime: [O,p]}
-                            // console.log('seasonDataObject', seasonDataObject, 'tempIndex', tempIndex)
                           }} if (tempIndex===0) { console.log('new player');
                             seasonData[awayIndex].lineup.push(fullLineup[1][k])}
                         } // end k loop for now2
                       
-                      //   idArray = [];
-                      //   for (k=0; k<data3[data3.length-1].seasonData[awayIndex].lineup.length; k++) {idArray.push(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)}
-                      // console.log(idArray)
+
                       // for (k=0;k<idArray.length;k++) {for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {
                       //   if (idArray.includes(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)) {
                       //     fiveOnFiveArray=[], PPArray=[]; PKArray=[]; specialTeamsArray=[]; fiveOnSixArray=[]; sixOnFiveArray=[]; overtimeArray=[]
