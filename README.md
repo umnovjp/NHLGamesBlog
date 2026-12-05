@@ -35,20 +35,27 @@ game 3 01/26 goalType3 sometimes has 2G (period 2 7:34, period 2 0:55) then goal
 Finally I have solution. I need nested array of players by team, not array of 40 players but 2 arrays of 20 players. 
 
 Contents 
-1st second .then 56 data2 schedule
-function displayGameData 65
-2nd second .then 82 data game info
-3rd second .then 103 data3 api/tips
-end 3rd second .then 109 
-4th second .then 123 data1 shiftcharts
+1st second .then 50 data2 schedule
+function displayGameData 58
+2nd second .then 75 data game info
+3rd second .then 93 data3 api/tips
 
-start 505 is statement 127
+push fulllineup
 
-final result for fullLineup 235 
+4th second .then 110 data1 shiftcharts
 
-end 505 if statement 241 
+start 505 if statement 112
 
-end 4rd second .then 253
-end 2nd second .then 254
-end finction displayGameData 255
-end 1st second .then 256
+final result for fullLineup 225 
+
+end 505 if statement 230 
+
+if data3 contains data loop 239
+
+end if data3 contains data loop 313
+
+end 4rd second .then 333
+end 3rd second .then 334
+end 2nd second .then 335
+end finction displayGameData 336
+end 1st second .then 337
