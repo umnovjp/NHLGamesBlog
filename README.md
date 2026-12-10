@@ -61,3 +61,7 @@ end finction displayGameData 336
 end 1st second .then 337
 
 for loop fulllineup, if idNumber in fulllineup belongs to idArray. If it does, I need to calculate seasonDataObject. But if it does not I do the same. So I calculate object anyway. And then I want to figure out what to do if I have a player in data3 but he is not in fulllineup. I need to pass object unchanged. from data3 to data3. SO I delete then update element from seasonData if idNumber matched. if did not match it stays the same. and if player is new element is added. Order of actions: create seasonDataObject for current player from fulllineup. Then check if he is in data3. If he is delete update element. If he is not, add. 
+
+idArray calculated line 242
+k loop over fulllineup length 244-285
+l loop over seasonData length 245-283 
