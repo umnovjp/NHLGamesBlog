@@ -305,22 +305,34 @@
         "tip_id": "c4c5"
     },
     {
-        "title": "You are watching stats for WPG at TBL game # 2026020204 on 2026-10-29. Period: 1 Time: 02:20 fiveOnFiveHome  Scorer: Brayden Point Assists:Nikita Kucherov Jake Guentzel74-24,57-81,36,19 88-74,77-86,59,21Period: 1 Time: 17:45 fiveOnFiveAway  Scorer: Neal Pionk Assists:Cole Perfetti Mark Scheifele74-54,4-55,13,91 88-51,78-25,93,94Period: 2 Time: 09:43 fiveOnFiveHome  Scorer: Conor Geekie Assists:Dominic James Jeffrey Viel74-2,38-17,9,27 88-74,51-25,94,17Period: 2 Time: 15:56 HomePP_AwayPK  Scorer: Anthony Cirelli Assists:Pontus Holmberg Gage Goncalves74-24,38-17,9 88-74-71,29,93,94Period: 2 Time: 18:07 fiveOnFiveHome  Scorer: John Carlson Assists:Pontus Holmberg Brandon Hagel74-54,4-81,19,61 88-74,51-71,38,29Period: 2 Time: 19:03 fiveOnFiveHome  Scorer: Brandon Hagel Assists:Anthony Cirelli Pontus Holmberg74-24,57-55,81,13 88-27,90-71,38,29Period: 3 Time: 07:00 fiveOnFiveAway  Scorer: Dylan Samberg Assists:Cole Perfetti Mark Scheifele35-24,54-55,13,91 88-77,81-71,38,29Period: 3 Time: 08:50 fiveOnFiveAway  Scorer: Neal Pionk Assists:Dawson Mercer Kyle Connor35-54,4-81,19,61 88-74,51-86,59,21Period: 3 Time: 17:12 awaySixOnFive  Scorer: Kyle Connor Assists:Mark Scheifele Dylan Samberg-54,4-55,81,13,91 88-77,81-71,38,29Period: 3 Time: 18:29 homeEN  Scorer: Pontus Holmberg Assists:Anthony Cirelli Brandon Hagel-54,4-55,81,13,91 88-27,81-71,38,29",
-        "username": "no code update tonight",
-        "tip": "5x5 score was 4:3 TBL. TBL scored one on PP. And 6x5 score was 1:1. ",
-        "topic": "2026020204 52 14",
+        "title": "You are watching stats for MIN at CBJ game # 2026020505 on 2026-12-10. Period: 1 Time: 08:30 fiveOnFiveHome  Scorer: Charlie Coyle Assists:Valeri Nichushkin Damon Severson32-46,26-14,97,12 73-78,8-3,23,43Period: 1 Time: 12:08 fiveOnFiveHome  Scorer: Adam Fantilli Assists:Conor Garland Zach Werenski32-24,82-17,47,10 73-44,8-83,4,19Period: 1 Time: 13:50 fiveOnFiveAway  Scorer: Blake Coleman Assists:Jared Spurgeon Ryan Hartman32-46,26-20,38,49 73-78,8-91,89,93Period: 1 Time: 18:14 HomePP_AwayPK  Scorer: Zach Werenski Assists:Charlie Coyle 32-7,26-20,47 73-8-3,91,89,93Period: 1 Time: 19:40 HomePP_AwayPK  Scorer: Adam Fantilli Assists:Ivan Provorov Sean Monahan32-7,26-20,12 73-9-23,43,83,19Period: 2 Time: 02:09 fiveOnFiveAway  Scorer: Michael McCarron Assists:Marcus Foligno Bobby Brink30-24,7-17,47,10 73-9,15-91,4,19Period: 2 Time: 04:34 fiveOnFiveHome  Scorer: Charlie Coyle Assists: 30-46,26-14,97,12 73-78,8-3,23,43Period: 2 Time: 07:38 fiveOnFiveAway  Scorer: Kirill Kaprizov Assists:Matt Boldy Joel Eriksson Ek30-43,7-14,97,12 73-78,8-83,4,19Period: 2 Time: 13:36 fiveOnFiveAway  Scorer: Bobby Brink Assists:Marcus Foligno Jared Spurgeon30-46,26-17,47,10 73-9,5-91,89,93Period: 3 Time: 14:10 fiveOnFiveHome  Scorer: Isac Lundeström Assists:Jack Williams Mikael Pyyhtia30-24,82-17,38,10 73-9,15-21,82,92Period: 3 Time: 17:33 homeEN  Scorer: Conor Garland Assists: -46,43-14,97,12,49 73-9,15-23,83,89",
+        "username": "no code update lack of time",
+        "tip": "just throwing this game to the mix. will be deleted. #97 1:3, #43 just 1:1, #7 2:2, #46 2:3. Where the goals were scored? Who from MIN was on ice? ",
+        "topic": "2026020505 30 29",
         "seasonData": [
             {
                 "team": "WPG",
+                "lineup": []
+            },
+            {
+                "team": "DAL",
+                "lineup": []
+            },
+            {
+                "team": "COL",
+                "lineup": []
+            },
+            {
+                "team": "MIN",
                 "lineup": [
                     {
-                        "playerId": 8476331,
-                        "teamId": 52,
-                        "number": 2,
-                        "position": "D",
+                        "playerId": 8473422,
+                        "teamId": 30,
+                        "number": 71,
+                        "position": "L",
                         "fiveOnFive": [
                             0,
-                            1
+                            0
                         ],
                         "PP": [
                             0,
@@ -349,78 +361,8 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8476392,
-                        "teamId": 52,
-                        "number": 17,
-                        "position": "C",
-                        "fiveOnFive": [
-                            0,
-                            1
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            1
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            0,
-                            0
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8476460,
-                        "teamId": 52,
-                        "number": 55,
-                        "position": "C",
-                        "fiveOnFive": [
-                            2,
-                            1
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            0
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            1,
-                            1
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8477938,
-                        "teamId": 52,
+                        "playerId": 8474567,
+                        "teamId": 30,
                         "number": 24,
                         "position": "D",
                         "fiveOnFive": [
@@ -433,7 +375,7 @@
                         ],
                         "PK": [
                             0,
-                            1
+                            0
                         ],
                         "specialTeams": [
                             0,
@@ -454,258 +396,13 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8478398,
-                        "teamId": 52,
-                        "number": 81,
-                        "position": "L",
-                        "fiveOnFive": [
-                            1,
-                            3
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            0
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            1,
-                            1
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8479973,
-                        "teamId": 52,
-                        "number": 74,
-                        "position": "G",
-                        "fiveOnFive": [
-                            1,
-                            4
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            1
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            0,
-                            0
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8479983,
-                        "teamId": 52,
-                        "number": 38,
-                        "position": "D",
-                        "fiveOnFive": [
-                            0,
-                            1
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            1
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            0,
-                            0
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8480014,
-                        "teamId": 52,
-                        "number": 13,
-                        "position": "C",
-                        "fiveOnFive": [
-                            2,
-                            1
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            0
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            1,
-                            1
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8480049,
-                        "teamId": 52,
-                        "number": 54,
-                        "position": "D",
-                        "fiveOnFive": [
-                            3,
-                            1
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            0
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            1,
-                            1
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8480113,
-                        "teamId": 52,
-                        "number": 9,
-                        "position": "L",
-                        "fiveOnFive": [
-                            0,
-                            1
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            1
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            0,
-                            0
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8480145,
-                        "teamId": 52,
-                        "number": 4,
+                        "playerId": 8474716,
+                        "teamId": 30,
+                        "number": 46,
                         "position": "D",
                         "fiveOnFive": [
                             2,
-                            1
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            0
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            1,
-                            1
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8480289,
-                        "teamId": 52,
-                        "number": 36,
-                        "position": "C",
-                        "fiveOnFive": [
-                            0,
-                            1
+                            2
                         ],
                         "PP": [
                             0,
@@ -725,7 +422,7 @@
                         ],
                         "SixOnFive": [
                             0,
-                            0
+                            1
                         ],
                         "overtime": [
                             0,
@@ -734,82 +431,12 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8481043,
-                        "teamId": 52,
-                        "number": 45,
+                        "playerId": 8475220,
+                        "teamId": 30,
+                        "number": 17,
                         "position": "L",
                         "fiveOnFive": [
-                            0,
-                            0
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            0
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            0,
-                            0
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8482076,
-                        "teamId": 52,
-                        "number": 35,
-                        "position": "G",
-                        "fiveOnFive": [
                             2,
-                            0
-                        ],
-                        "PP": [
-                            0,
-                            0
-                        ],
-                        "PK": [
-                            0,
-                            0
-                        ],
-                        "specialTeams": [
-                            0,
-                            0
-                        ],
-                        "FiveOnSix": [
-                            0,
-                            0
-                        ],
-                        "SixOnFive": [
-                            0,
-                            0
-                        ],
-                        "overtime": [
-                            0,
-                            0
-                        ],
-                        "GP": 1
-                    },
-                    {
-                        "playerId": 8482110,
-                        "teamId": 52,
-                        "number": 19,
-                        "position": "C",
-                        "fiveOnFive": [
-                            1,
                             2
                         ],
                         "PP": [
@@ -839,12 +466,12 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8482149,
-                        "teamId": 52,
-                        "number": 91,
-                        "position": "C",
+                        "playerId": 8476399,
+                        "teamId": 30,
+                        "number": 20,
+                        "position": "L",
                         "fiveOnFive": [
-                            2,
+                            1,
                             0
                         ],
                         "PP": [
@@ -853,7 +480,7 @@
                         ],
                         "PK": [
                             0,
-                            0
+                            2
                         ],
                         "specialTeams": [
                             0,
@@ -864,8 +491,8 @@
                             0
                         ],
                         "SixOnFive": [
-                            1,
-                            1
+                            0,
+                            0
                         ],
                         "overtime": [
                             0,
@@ -874,12 +501,47 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8482765,
-                        "teamId": 52,
-                        "number": 27,
+                        "playerId": 8477446,
+                        "teamId": 30,
+                        "number": 47,
+                        "position": "C",
+                        "fiveOnFive": [
+                            2,
+                            1
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            1
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            0
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8477451,
+                        "teamId": 30,
+                        "number": 38,
                         "position": "R",
                         "fiveOnFive": [
-                            0,
+                            1,
                             1
                         ],
                         "PP": [
@@ -909,9 +571,114 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8483471,
-                        "teamId": 52,
-                        "number": 93,
+                        "playerId": 8478493,
+                        "teamId": 30,
+                        "number": 14,
+                        "position": "C",
+                        "fiveOnFive": [
+                            1,
+                            2
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            0
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            1
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8478864,
+                        "teamId": 30,
+                        "number": 97,
+                        "position": "L",
+                        "fiveOnFive": [
+                            1,
+                            2
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            0
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            1
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8479406,
+                        "teamId": 30,
+                        "number": 32,
+                        "position": "G",
+                        "fiveOnFive": [
+                            1,
+                            2
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            2
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            0
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8479580,
+                        "teamId": 30,
+                        "number": 23,
                         "position": "C",
                         "fiveOnFive": [
                             0,
@@ -944,9 +711,254 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8483510,
-                        "teamId": 52,
-                        "number": 57,
+                        "playerId": 8480800,
+                        "teamId": 30,
+                        "number": 43,
+                        "position": "D",
+                        "fiveOnFive": [
+                            1,
+                            0
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            0
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            1
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8481477,
+                        "teamId": 30,
+                        "number": 78,
+                        "position": "C",
+                        "fiveOnFive": [
+                            0,
+                            0
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            0
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            0
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8481553,
+                        "teamId": 30,
+                        "number": 10,
+                        "position": "R",
+                        "fiveOnFive": [
+                            2,
+                            2
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            0
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            0
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8481557,
+                        "teamId": 30,
+                        "number": 12,
+                        "position": "L",
+                        "fiveOnFive": [
+                            1,
+                            2
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            1
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            1
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8482122,
+                        "teamId": 30,
+                        "number": 7,
+                        "position": "D",
+                        "fiveOnFive": [
+                            2,
+                            0
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            2
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            0
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8482641,
+                        "teamId": 30,
+                        "number": 26,
+                        "position": "D",
+                        "fiveOnFive": [
+                            2,
+                            2
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            2
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            0
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8482661,
+                        "teamId": 30,
+                        "number": 30,
+                        "position": "G",
+                        "fiveOnFive": [
+                            3,
+                            2
+                        ],
+                        "PP": [
+                            0,
+                            0
+                        ],
+                        "PK": [
+                            0,
+                            0
+                        ],
+                        "specialTeams": [
+                            0,
+                            0
+                        ],
+                        "FiveOnSix": [
+                            0,
+                            0
+                        ],
+                        "SixOnFive": [
+                            0,
+                            0
+                        ],
+                        "overtime": [
+                            0,
+                            0
+                        ],
+                        "GP": 1
+                    },
+                    {
+                        "playerId": 8483766,
+                        "teamId": 30,
+                        "number": 82,
                         "position": "D",
                         "fiveOnFive": [
                             0,
@@ -979,13 +991,13 @@
                         "GP": 1
                     },
                     {
-                        "playerId": 8486025,
-                        "teamId": 52,
-                        "number": 61,
-                        "position": "C",
+                        "playerId": 8485702,
+                        "teamId": 30,
+                        "number": 49,
+                        "position": "R",
                         "fiveOnFive": [
                             1,
-                            1
+                            0
                         ],
                         "PP": [
                             0,
@@ -1005,7 +1017,7 @@
                         ],
                         "SixOnFive": [
                             0,
-                            0
+                            1
                         ],
                         "overtime": [
                             0,
@@ -1014,18 +1026,6 @@
                         "GP": 1
                     }
                 ]
-            },
-            {
-                "team": "DAL",
-                "lineup": []
-            },
-            {
-                "team": "COL",
-                "lineup": []
-            },
-            {
-                "team": "MIN",
-                "lineup": []
             },
             {
                 "team": "VGK",
@@ -1040,6 +1040,6 @@
                 "lineup": []
             }
         ],
-        "tip_id": "f92c"
+        "tip_id": "3e8c"
     }
 ]
