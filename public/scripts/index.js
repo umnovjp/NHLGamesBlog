@@ -240,8 +240,9 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                           
                         idArray = [];
                         for (k=0; k<data3[data3.length-1].seasonData[awayIndex].lineup.length; k++) {idArray.push(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)}
-
-                          for (k=0;k<fullLineup[1].length;k++) { tempIndex=0;
+                        fullLineupArray = [];
+                        for (k=0;k<fullLineup.length;k++) {fullLineupArray.push(fullLineup[1][k].playerId)}
+                         for (k=0;k<fullLineup[1].length;k++) { tempIndex=0;
                           for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {if (fullLineup[1][k].playerId===data3[data3.length-1].seasonData[awayIndex].lineup[l].playerId) { tempIndex=1
                             console.log('fullLineup this game', fullLineup[1][k], 'exists already', data3[data3.length-1].seasonData[awayIndex].lineup[l] )
 
@@ -283,7 +284,9 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                           }} if (tempIndex===0) { console.log('new player');
                             seasonData[awayIndex].lineup.push(fullLineup[1][k])}
                         } // end k loop for now2
-                      
+                        
+                        for (k=0;k<idArray.length;k++) {if (fullLineupArray.includes(idArray[k])) {}
+                      else {seasonData[awayIndex].lineup.push(data3[data3.length-1].seasonData[awayIndex].lineup[k])}}
 
                       // for (k=0;k<idArray.length;k++) {for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {
                       //   if (idArray.includes(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)) {
