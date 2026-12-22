@@ -233,7 +233,7 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                     else {console.log('add me');
                       for (j=0;j<data3[data3.length-1].seasonData.length;j++) {if (data.awayTeam.abbrev===seasonData[j].team) {// this loop is to determine if team from array of 7 played as away team 
                         awayIndex=j;
-                      console.log('awayTeam ', awayIndex, 'data3', data3[data3.length-1].seasonData[awayIndex], 'fullLineup', fullLineup[1], 'equality', data3[data3.length-1].seasonData[awayIndex].lineup[1]);
+                      console.log('awayTeam ', awayIndex, 'data3', data3[data3.length-1].seasonData[awayIndex], 'fullLineup', fullLineup[1], 'equality', data3[data3.length-1].seasonData[awayIndex].lineup);
                       if (data3[data3.length-1].seasonData[awayIndex].lineup.length===0) { console.log('line 244, first game of the season', seasonData[awayIndex]);
                         for (k=0;k<fullLineup[1].length;k++) {seasonData[awayIndex].lineup.push(fullLineup[1][k])}}
                         else if (data3[data3.length-1].seasonData[awayIndex].lineup.length>0) { // this loop runs if this is not first game of the season therefore array has some elements 
@@ -283,7 +283,7 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                             //   seasonData[awayIndex].lineup.push(seasonDataObject);
                             // // fullLineup[x] format: {playerId: X, teamId: Y, position: Z, number: A, fiveOnFive: [B,C], PP: [D,E], PK: [F,G], specialTeams: [H.I], FiveOnSix: [J,K], SixOnFive: [L,M], overtime: [O,p]}
                           }} if (tempIndex===0) { console.log('new player');
-                            seasonData[awayIndex].lineup.push(fullLineup[1][k])}
+                            seasonData[awayIndex].lineup.push('new player', fullLineup[1][k])}
                         } // end k loop for now2
                         
                         for (k=0;k<idArray.length;k++) {if (fullLineupArray.includes(idArray[k])) {}
