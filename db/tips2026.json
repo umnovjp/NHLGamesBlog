@@ -1081,13 +1081,14 @@
     },
     {
         "title": "You are watching stats for WPG at FLA game # 2026020215 on 2026-10-30. Period: 1 Time: 18:15 HomePP_AwayPK  Scorer: Sam Reinhart Assists:Carter Verhaeghe Seth Jones35-54,4-17,9 40-3-23,13,19,8Period: 2 Time: 02:38 fiveOnFiveHome  Scorer: Anton Lundell Assists:Seth Jones 35-2,38-81,19,61 40-3,77-20,27,15Period: 2 Time: 09:51 HomePK_AwayPP  Scorer: Kyle Connor Assists:Mark Scheifele Neal Pionk35-4-55,81,13,91 40-3,77-20Period: 2 Time: 15:24 HomePP_AwayPK  Scorer: Seth Jones Assists:Sam Reinhart 35-2,38-17,9 40-3-23,13,19,8Period: 3 Time: 08:46 fiveOnFiveAway  Scorer: Morgan Barron Assists:Dawson Mercer Dylan DeMelo35-2,24-36,19,91 40-7,6-23,13,95Period: 3 Time: 13:33 fiveOnFiveHome  Scorer: Anton Lundell Assists:Lars Eller Eetu Luostarinen35-54,4-55,81,13 40-5,42-20,27,15Period: 3 Time: 18:21 homeEN  Scorer: Anton Lundell Assists:Eetu Luostarinen -54,4-55,81,13,91 40-3,77-20,27,15",
-        "username": "testing code again to check how many players are added in game 2 I hope just 20 and not 38",
-        "tip": "trying code again",
+        "username": "need to figure out why 38 players are added to seasonData and not 20",
+        "tip": "test run again tonight",
         "topic": "2026020215 52 13",
         "seasonData": [
             {
                 "team": "WPG",
                 "lineup": [
+                    "second time",
                     {
                         "playerId": 8476331,
                         "teamId": 52,
@@ -1123,6 +1124,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8476392,
                         "teamId": 52,
@@ -1158,6 +1160,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8476460,
                         "teamId": 52,
@@ -1193,6 +1196,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8477938,
                         "teamId": 52,
@@ -1228,6 +1232,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8478398,
                         "teamId": 52,
@@ -1263,6 +1268,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8479973,
                         "teamId": 52,
@@ -1298,6 +1304,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8479983,
                         "teamId": 52,
@@ -1333,6 +1340,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8480014,
                         "teamId": 52,
@@ -1368,6 +1376,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8480049,
                         "teamId": 52,
@@ -1403,6 +1412,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8480113,
                         "teamId": 52,
@@ -1438,6 +1448,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8480145,
                         "teamId": 52,
@@ -1473,6 +1484,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8480289,
                         "teamId": 52,
@@ -1508,6 +1520,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8481043,
                         "teamId": 52,
@@ -1543,6 +1556,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8482076,
                         "teamId": 52,
@@ -1578,6 +1592,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8482110,
                         "teamId": 52,
@@ -1613,6 +1628,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8482149,
                         "teamId": 52,
@@ -1648,6 +1664,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8482765,
                         "teamId": 52,
@@ -1683,6 +1700,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8483510,
                         "teamId": 52,
@@ -1718,6 +1736,7 @@
                         ],
                         "GP": 1
                     },
+                    "second time",
                     {
                         "playerId": 8486025,
                         "teamId": 52,
@@ -1753,6 +1772,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8476460,
                         "teamId": 52,
@@ -1788,6 +1808,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8477938,
                         "teamId": 52,
@@ -1823,6 +1844,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8478398,
                         "teamId": 52,
@@ -1858,6 +1880,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8479973,
                         "teamId": 52,
@@ -1893,6 +1916,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8479983,
                         "teamId": 52,
@@ -1928,6 +1952,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8480014,
                         "teamId": 52,
@@ -1963,6 +1988,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8480049,
                         "teamId": 52,
@@ -1998,6 +2024,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8480113,
                         "teamId": 52,
@@ -2033,6 +2060,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8480145,
                         "teamId": 52,
@@ -2068,6 +2096,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8480289,
                         "teamId": 52,
@@ -2103,6 +2132,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8481043,
                         "teamId": 52,
@@ -2138,6 +2168,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8482076,
                         "teamId": 52,
@@ -2173,6 +2204,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8482110,
                         "teamId": 52,
@@ -2208,6 +2240,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8482149,
                         "teamId": 52,
@@ -2243,6 +2276,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8482765,
                         "teamId": 52,
@@ -2278,6 +2312,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8483471,
                         "teamId": 52,
@@ -2313,6 +2348,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8483510,
                         "teamId": 52,
@@ -2348,6 +2384,7 @@
                         ],
                         "GP": 1
                     },
+                    "data3",
                     {
                         "playerId": 8486025,
                         "teamId": 52,
@@ -2410,6 +2447,6 @@
                 "lineup": []
             }
         ],
-        "tip_id": "f46c"
+        "tip_id": "5b67"
     }
 ]
