@@ -282,12 +282,13 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                             //   PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
                             //   seasonData[awayIndex].lineup.push(seasonDataObject);
                             // // fullLineup[x] format: {playerId: X, teamId: Y, position: Z, number: A, fiveOnFive: [B,C], PP: [D,E], PK: [F,G], specialTeams: [H.I], FiveOnSix: [J,K], SixOnFive: [L,M], overtime: [O,p]}
-                          }} if (tempIndex===0) { console.log('new player');
-                            seasonData[awayIndex].lineup.push('new player', fullLineup[1][k])}
+                          }} 
+                          // if (tempIndex===0) { console.log('new player');
+                          //   seasonData[awayIndex].lineup.push('new player', fullLineup[1][k])}
                         } // end k loop for now2
                         
                         for (k=0;k<idArray.length;k++) {if (fullLineupArray.includes(idArray[k])) {}
-                      else {seasonData[awayIndex].lineup.push(data3[data3.length-1].seasonData[awayIndex].lineup[k])}}
+                      else {seasonData[awayIndex].lineup.push('data3', data3[data3.length-1].seasonData[awayIndex].lineup[k])}}
 
                       // for (k=0;k<idArray.length;k++) {for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {
                       //   if (idArray.includes(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)) {
