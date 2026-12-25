@@ -241,11 +241,11 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                         idArray = [];
                         for (k=0; k<data3[data3.length-1].seasonData[awayIndex].lineup.length; k++) {idArray.push(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)}
                         fullLineupArray = [];
-                        for (k=0;k<fullLineup.length;k++) {fullLineupArray.push(fullLineup[1][k].playerId)}
+                        for (k=0;k<fullLineup[1].length;k++) {fullLineupArray.push(fullLineup[1][k].playerId)}
                          for (k=0;k<fullLineup[1].length;k++) { tempIndex=0;
                           for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {if (fullLineup[1][k].playerId===data3[data3.length-1].seasonData[awayIndex].lineup[l].playerId) { tempIndex=1
-                            console.log('fullLineup this game', fullLineup[1][k], 'exists already', data3[data3.length-1].seasonData[awayIndex].lineup[l] )
-                            console.log(data3[data3.length-1].seasonData[awayIndex].lineup[l])
+                            // console.log('fullLineup this game', fullLineup[1][k], 'exists already', data3[data3.length-1].seasonData[awayIndex].lineup[l] )
+                            // console.log(data3[data3.length-1].seasonData[awayIndex].lineup[l])
                             fiveOnFiveArray=[], PPArray=[]; PKArray=[]; specialTeamsArray=[]; fiveOnSixArray=[]; sixOnFiveArray=[]; overtimeArray=[];
                             for (m=0;m<2;m++) { // m is goal for or against
                               // seasonDataObject = {playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, fiveOnFive[m]: fullLineup[1][k].fiveOnFive[m] + data3[data3.length-1].seasonData[awayIndex].lineup.fiveOnFive[m]}
@@ -261,7 +261,7 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                               }
                             const seasonDataObject = { playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, number: fullLineup[1][k].number, fiveOnFive: fiveOnFiveArray, PP: PPArray, 
                               PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
-                              console.log(seasonDataObject)
+                              // console.log(seasonDataObject)
                               seasonData[awayIndex].lineup.push('second time', seasonDataObject)
 
                             // const seasonDataObject = {playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, fiveOnFive: , PP: PPArray, 
@@ -314,6 +314,7 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                       // }
                     
  //                   } // end k,l loops
+                        console.log('fullLineupArray', fullLineupArray, 'idArray', idArray)
                       console.log(seasonData[awayIndex].lineup)
                       } // end second condition if
                       }} // end away j loop  
