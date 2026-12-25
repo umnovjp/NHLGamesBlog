@@ -283,8 +283,8 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                             //   seasonData[awayIndex].lineup.push(seasonDataObject);
                             // // fullLineup[x] format: {playerId: X, teamId: Y, position: Z, number: A, fiveOnFive: [B,C], PP: [D,E], PK: [F,G], specialTeams: [H.I], FiveOnSix: [J,K], SixOnFive: [L,M], overtime: [O,p]}
                           }} 
-                          // if (tempIndex===0) { console.log('new player');
-                          //   seasonData[awayIndex].lineup.push('new player', fullLineup[1][k])}
+                          if (tempIndex===0) { console.log('new player');
+                            seasonData[awayIndex].lineup.push('new player', fullLineup[1][k])}
                         } // end k loop for now2
                         
                         for (k=0;k<idArray.length;k++) {if (fullLineupArray.includes(idArray[k])) {}
