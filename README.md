@@ -68,3 +68,8 @@ l loop over seasonData length 246-285
 if loop 246-285 if a player in fulllineup is in seasonData
 seasondata push 286
 another seasonData push 289-290
+
+WPG games added 12/28 MIN 2696 lineup 2705-2774,2775-2844,2845-xx,3615-3649=945=27*35
+12/15 STL 1818 lineup 1827-2666 = 840=24x35
+10/30 FLA 1045 lineup 1054-1788=735=21x35
+10/29 TBL 307 lineup 316-1015=700=20x35
