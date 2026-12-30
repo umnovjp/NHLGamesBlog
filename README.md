@@ -69,6 +69,8 @@ if loop 246-285 if a player in fulllineup is in seasonData
 seasondata push 286
 another seasonData push 289-290
 
-WPG games added 12/26 1818 lineup 1827 2736=910=26*35 
+WPG games added 
+12/22 2766 lineup 2775 3684 910
+12/26 1818 lineup 1827 2736=910=26*35 
 10/30 FLA 1045 lineup 1054-1788=735=21x35
 10/29 TBL 307 lineup 316-1015=700=20x35
