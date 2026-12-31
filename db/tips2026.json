@@ -306,8 +306,8 @@
     },
     {
         "title": "You are watching stats for WPG at TBL game # 2026020204 on 2026-10-29. Period: 1 Time: 02:20 fiveOnFiveHome  Scorer: Brayden Point Assists:Nikita Kucherov Jake Guentzel74-24,57-81,36,19 88-74,77-86,59,21Period: 1 Time: 17:45 fiveOnFiveAway  Scorer: Neal Pionk Assists:Cole Perfetti Mark Scheifele74-54,4-55,13,91 88-51,78-25,93,94Period: 2 Time: 09:43 fiveOnFiveHome  Scorer: Conor Geekie Assists:Dominic James Jeffrey Viel74-2,38-17,9,27 88-74,51-25,94,17Period: 2 Time: 15:56 HomePP_AwayPK  Scorer: Anthony Cirelli Assists:Pontus Holmberg Gage Goncalves74-24,38-17,9 88-74-71,29,93,94Period: 2 Time: 18:07 fiveOnFiveHome  Scorer: John Carlson Assists:Pontus Holmberg Brandon Hagel74-54,4-81,19,61 88-74,51-71,38,29Period: 2 Time: 19:03 fiveOnFiveHome  Scorer: Brandon Hagel Assists:Anthony Cirelli Pontus Holmberg74-24,57-55,81,13 88-27,90-71,38,29Period: 3 Time: 07:00 fiveOnFiveAway  Scorer: Dylan Samberg Assists:Cole Perfetti Mark Scheifele35-24,54-55,13,91 88-77,81-71,38,29Period: 3 Time: 08:50 fiveOnFiveAway  Scorer: Neal Pionk Assists:Dawson Mercer Kyle Connor35-54,4-81,19,61 88-74,51-86,59,21Period: 3 Time: 17:12 awaySixOnFive  Scorer: Kyle Connor Assists:Mark Scheifele Dylan Samberg-54,4-55,81,13,91 88-77,81-71,38,29Period: 3 Time: 18:29 homeEN  Scorer: Pontus Holmberg Assists:Anthony Cirelli Brandon Hagel-54,4-55,81,13,91 88-27,81-71,38,29",
-        "username": "deleted 4 games adding them again to verify GP is added correctly",
-        "tip": "deleted 4 games adding them again to verify GP is added correctly",
+        "username": "deleted 4 games again, adding them one more time to verify GP is added correctly",
+        "tip": "deleted 4 games again, adding them one more time to verify GP is added correctly",
         "topic": "2026020204 52 14",
         "seasonData": [
             {
@@ -1040,12 +1040,12 @@
                 "lineup": []
             }
         ],
-        "tip_id": "1deb"
+        "tip_id": "815a"
     },
     {
         "title": "You are watching stats for WPG at FLA game # 2026020215 on 2026-10-30. Period: 1 Time: 18:15 HomePP_AwayPK  Scorer: Sam Reinhart Assists:Carter Verhaeghe Seth Jones35-54,4-17,9 40-3-23,13,19,8Period: 2 Time: 02:38 fiveOnFiveHome  Scorer: Anton Lundell Assists:Seth Jones 35-2,38-81,19,61 40-3,77-20,27,15Period: 2 Time: 09:51 HomePK_AwayPP  Scorer: Kyle Connor Assists:Mark Scheifele Neal Pionk35-4-55,81,13,91 40-3,77-20Period: 2 Time: 15:24 HomePP_AwayPK  Scorer: Seth Jones Assists:Sam Reinhart 35-2,38-17,9 40-3-23,13,19,8Period: 3 Time: 08:46 fiveOnFiveAway  Scorer: Morgan Barron Assists:Dawson Mercer Dylan DeMelo35-2,24-36,19,91 40-7,6-23,13,95Period: 3 Time: 13:33 fiveOnFiveHome  Scorer: Anton Lundell Assists:Lars Eller Eetu Luostarinen35-54,4-55,81,13 40-5,42-20,27,15Period: 3 Time: 18:21 homeEN  Scorer: Anton Lundell Assists:Eetu Luostarinen -54,4-55,81,13,91 40-3,77-20,27,15",
-        "username": "deleted 4 games adding them again to verify GP is added correctly",
-        "tip": "deleted 4 games adding them again to verify GP is added correctly",
+        "username": "deleted 4 games again, adding them one more time to verify GP is added correctly",
+        "tip": "deleted 4 games again, adding them one more time to verify GP is added correctly",
         "topic": "2026020215 52 13",
         "seasonData": [
             {
@@ -1813,12 +1813,12 @@
                 "lineup": []
             }
         ],
-        "tip_id": "f0e2"
+        "tip_id": "29c3"
     },
     {
         "title": "You are watching stats for WPG at MIN game # 2026020608 on 2026-12-26. Period: 1 Time: 02:23 fiveOnFiveAway  Scorer: Noah Gregor Assists:Mario Ferraro Stuart Skinner74-38,8,77-7,73 30-24,3-38,10,49Period: 1 Time: 03:43 fiveOnFiveAway  Scorer: Dawson Mercer Assists:Dylan Samberg Cole Perfetti74-54,4-36,19,91 30-46,43-14,97,12Period: 2 Time: 15:30 fiveOnFiveHome  Scorer: Quinn Hughes Assists: 74-44,4-55,81,61 30-46,3,43-20,14Period: 2 Time: 19:44 fiveOnFiveHome  Scorer: Matt Boldy Assists:Kirill Kaprizov Brock Faber74-38,4-17,55,81 30-43,7-14,97,12Period: 3 Time: 15:41 AwaySH  Scorer: Morgan Barron Assists:Kyle Connor Neal Pionk74-54,4-81,36 30-43-38,14,97,12",
-        "username": "deleted 4 games adding them again to verify GP is added correctly",
-        "tip": "deleted 4 games adding them again to verify GP is added correctly",
+        "username": "deleted 4 games again, adding them one more time to verify GP is added correctly",
+        "tip": "deleted 4 games again, adding them one more time to verify GP is added correctly",
         "topic": "2026020608 52 30",
         "seasonData": [
             {
@@ -1857,7 +1857,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8476460,
@@ -1892,7 +1892,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8476480,
@@ -1997,7 +1997,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8479393,
@@ -2067,7 +2067,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8479983,
@@ -2102,7 +2102,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8480049,
@@ -2137,7 +2137,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8480113,
@@ -2172,7 +2172,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8480145,
@@ -2207,7 +2207,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8480289,
@@ -2242,7 +2242,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8481567,
@@ -2312,7 +2312,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8482149,
@@ -2347,7 +2347,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8482459,
@@ -2417,7 +2417,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8483510,
@@ -2452,7 +2452,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8483711,
@@ -2522,7 +2522,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8476331,
@@ -2761,12 +2761,12 @@
                 "lineup": []
             }
         ],
-        "tip_id": "ffae"
+        "tip_id": "ab37"
     },
     {
         "title": "You are watching stats for WPG at NSH game # 2026020596 on 2026-12-22. Period: 1 Time: 03:55 HomePK_AwayPP  Scorer: Kyle Connor Assists:Josh Morrissey Mark Scheifele74-44-55,81,13,91 74-76,2-14,18Period: 2 Time: 18:32 fiveOnFiveAway  Scorer: Morgan Barron Assists:Gabriel Vilardi Cole Perfetti74-54,4-13,36,91 74-41,3-91,18,22Period: 2 Time: 19:31 fiveOnFiveHome  Scorer: Ryan O'Reilly Assists: 74-24,8-17,9,19 74-76,3-90,28,21Period: 3 Time: 03:35 fiveOnFiveHome  Scorer: Nino Niederreiter Assists:Alexander Kerfoot 74-44,38-13,36,91 74-59,2-28,14,21Period: 5 Time: 00:00 shootout  Scorer: Mark Scheifele Assists: -- --",
-        "username": "deleted 4 games adding them again to verify GP is added correctly",
-        "tip": "deleted 4 games adding them again to verify GP is added correctly",
+        "username": "GP looks correct adding game 4",
+        "tip": "GP looks correct adding game 4 ",
         "topic": "2026020596 52 18",
         "seasonData": [
             {
@@ -2805,7 +2805,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8476460,
@@ -2840,7 +2840,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8476480,
@@ -2945,7 +2945,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8478398,
@@ -2980,7 +2980,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8479973,
@@ -3015,7 +3015,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8479983,
@@ -3050,7 +3050,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8480014,
@@ -3085,7 +3085,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8480049,
@@ -3120,7 +3120,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8480113,
@@ -3155,7 +3155,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8480145,
@@ -3190,7 +3190,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8480289,
@@ -3225,7 +3225,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8481043,
@@ -3260,7 +3260,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8481567,
@@ -3330,7 +3330,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8482149,
@@ -3365,7 +3365,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8482765,
@@ -3400,7 +3400,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8483711,
@@ -3470,7 +3470,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 4
                     },
                     {
                         "playerId": 8479393,
@@ -3575,7 +3575,7 @@
                             0,
                             0
                         ],
-                        "GP": 2
+                        "GP": 3
                     },
                     {
                         "playerId": 8476331,
@@ -3709,6 +3709,6 @@
                 "lineup": []
             }
         ],
-        "tip_id": "08c9"
+        "tip_id": "730b"
     }
 ]
