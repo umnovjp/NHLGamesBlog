@@ -222,7 +222,18 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                     else if (goalType4==='OTAway') { for (j=0;j<fullLineup[0].length;j++) {if ((goalType[0].includes(fullLineup[0][j].number))&&(goalType[0].lastIndexOf(fullLineup[0][j].number)>0)) {
                       fullLineup[0][j].overtime[1]=fullLineup[0][j].overtime[1]+1 }}
                       for (j=0;j<fullLineup[1].length;j++) {if ((goalType[1].includes(fullLineup[1][j].number))&&(goalType[1].lastIndexOf(fullLineup[1][j].number)>0)) {
-                      fullLineup[1][j].overtime[0]=fullLineup[1][j].overtime[0]+1 }}} // fullLineup ends here
+                      fullLineup[1][j].overtime[0]=fullLineup[1][j].overtime[0]+1 }}}
+                    else if (goalType4==='SpecialTeams') { for (j=0;j<fullLineup[0].length;j++) {if ((goalType[0].includes(fullLineup[0][j].number))&&(goalType[0].lastIndexOf(fullLineup[0][j].number)>0)) {
+                      fullLineup[0][j].specialTeams[1]=fullLineup[0][j].specialTeams[1]+1 }}
+                    for (j=0;j<fullLineup[1].length;j++) {if ((goalType[1].includes(fullLineup[1][j].number))&&(goalType[1].lastIndexOf(fullLineup[1][j].number)>0)) {
+                      fullLineup[1][j].specialTeams[0]=fullLineup[1][j].specialTeams[0]+1 }}}
+                    for (j=0;j<2;j++) {for (k=0;k<fullLineup[j].length;k++) {goalIndexHome=fullLineup[j][k].fiveOnFive[0]+fullLineup[j][k].PP[0]+fullLineup[j][k].PK[0]+fullLineup[j][k].fiveOnSix[0]+fullLineup[j][k].SixOnFive[0];
+                      goalIndexAway=fullLineup[j][k].fiveOnFive[1]+fullLineup[j][k].PP[1]+fullLineup[j][k].PK[1]+fullLineup[j][k].fiveOnSix[1]+fullLineup[j][k].SixOnFive[1];
+                      goalIndex=goalIndexHome+goalIndexAway;
+                      fullLineup[j][k].goalIndex=goalIndex
+                    }} 
+                      
+                      // fullLineup ends here
                     goalTime=[[],[]]; //goalTime[0] and goalTime[1] are array of times when each goal was scored [0] is ordered chronologically
                     for (j=0;j<onIceArray.length;j++) {if (onIceArray[j]==='newGoal') {goalTime[0].push(onIceArray[j+1]); goalTime[1].push(onIceArray[j+1]); k=k+1} // why do I need goalTime if I have goalTime2? 
                   } // end short j loop 
@@ -254,9 +265,11 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                                 specialTeamsArray.push(fullLineup[1][k].specialTeams[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].specialTeams[m])                                
                                 fiveOnSixArray.push(fullLineup[1][k].fiveOnSix[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].fiveOnSix[m])
                                 sixOnFiveArray.push(fullLineup[1][k].SixOnFive[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].SixOnFive[m])
-                                overtimeArray.push(fullLineup[1][k].overtime[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].overtime[m])
-                                goalIndex=fiveOnFiveArray[m]+PPArray[m]+PKArray[m]+specialTeamsArray[m]+fiveOnSixArray[m]+sixOnFiveArray[m]+overtimeArray[m]
+                                overtimeArray.push(fullLineup[1][k].overtime[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].overtime[m])                                
                               }
+                              goalIndexHome=fiveOnFiveArray[0]+PPArray[0]+PKArray[0]+specialTeamsArray[0]+fiveOnSixArray[0]+sixOnFiveArray[0]+overtimeArray[0];
+                              goalIndexAway=fiveOnFiveArray[1]+PPArray[1]+PKArray[1]+specialTeamsArray[1]+fiveOnSixArray[1]+sixOnFiveArray[1]+overtimeArray[1];
+                              goalIndex=goalIndexHome+goalIndexAway;
                             const seasonDataObject = { playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, number: fullLineup[1][k].number, fiveOnFive: fiveOnFiveArray, PP: PPArray, 
                               PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: data3[data3.length-1].seasonData[awayIndex].lineup[l].GP+1,
                             goalIndex: goalIndex
@@ -289,32 +302,9 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                         for (k=0;k<idArray.length;k++) {if (fullLineupArray.includes(idArray[k])) {}
                       else {seasonData[awayIndex].lineup.push(data3[data3.length-1].seasonData[awayIndex].lineup[k])}}
 
-                      // for (k=0;k<idArray.length;k++) {for (l=0;l<data3[data3.length-1].seasonData[awayIndex].lineup.length;l++) {
-                      //   if (idArray.includes(data3[data3.length-1].seasonData[awayIndex].lineup[k].playerId)) {
-                      //     fiveOnFiveArray=[], PPArray=[]; PKArray=[]; specialTeamsArray=[]; fiveOnSixArray=[]; sixOnFiveArray=[]; overtimeArray=[]
-                      //       GP=data3[data3.length-1].seasonData[awayIndex].lineup[l].GP+1
-                      //       for (m=0;m<2;m++) {
-                      //         // seasonDataObject = {playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, fiveOnFive[m]: fullLineup[1][k].fiveOnFive[m] + data3[data3.length-1].seasonData[awayIndex].lineup.fiveOnFive[m]}
-                      //           fiveOnFiveArray.push(fullLineup[1][k].fiveOnFive[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].fiveOnFive[m]);
-                      //           PPArray.push(fullLineup[1][k].PP[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].PP[m])
-                      //           PKArray.push(fullLineup[1][k].PK[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].PK[m])
-                      //           specialTeamsArray.push(fullLineup[1][k].specialTeams[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].specialTeams[m])
-                      //           fiveOnSixArray.push(fullLineup[1][k].FiveOnSix[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].FiveOnSix[m])
-                      //           sixOnFiveArray.push(fullLineup[1][k].SixOnFive[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].SixOnFive[m])
-                      //           overtimeArray.push(fullLineup[1][k].overtime[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].overtime[m])                                                                
-                      //         }
-                      //       const seasonDataObject = { playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, number: fullLineup[1][k].number, fiveOnFive: fiveOnFiveArray, PP: PPArray, 
-                      //         PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
-                      //         console.log(seasonDataObject)
-                      //        seasonData[awayIndex].lineup.push(seasonDataObject)
-                      //       }
-                              
-                      //      // seasonData[awayIndex].lineup.push(seasonDataObject)
-                      // }
-                    
- //                   } // end k,l loops
                         console.log('fullLineupArray', fullLineupArray, 'idArray', idArray)
                       console.log(seasonData[awayIndex].lineup)
+                      // for (k=0;k<seasondata[awayIndex].lineup.length;k++) {} to add loop to determine 5 highest goalIndex here
                       } // end second condition if
                       }} // end away j loop  
                      } // end else add me statement
