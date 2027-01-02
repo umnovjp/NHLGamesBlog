@@ -62,12 +62,15 @@ end 1st second .then 337
 
 for loop fulllineup, if idNumber in fulllineup belongs to idArray. If it does, I need to calculate seasonDataObject. But if it does not I do the same. So I calculate object anyway. And then I want to figure out what to do if I have a player in data3 but he is not in fulllineup. I need to pass object unchanged. from data3 to data3. SO I delete then update element from seasonData if idNumber matched. if did not match it stays the same. and if player is new element is added. Order of actions: create seasonDataObject for current player from fulllineup. Then check if he is in data3. If he is delete update element. If he is not, add. 
 
-idArray calculated line 242
-k loop over fulllineup length 245-287
-l loop over seasonData length 246-285 
-if loop 246-285 if a player in fulllineup is in seasonData
-seasondata push 286
-another seasonData push 289-290
+idArray calculated line 253
+k loop over fulllineup length 256-296
+l loop over seasonData length 257-293
+if loop 250-304 if a player in fulllineup is in seasonData
+seasondata push 277
+another seasonData push 295
+third seasondata push 299
+
+j away loop 245-305
 
 WPG games added 
 12/22 2766 lineup 2775 3684 910

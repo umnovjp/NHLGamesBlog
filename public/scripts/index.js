@@ -244,8 +244,8 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                     else {console.log('add me');
                       for (j=0;j<data3[data3.length-1].seasonData.length;j++) {if (data.awayTeam.abbrev===seasonData[j].team) {// this loop is to determine if team from array of 7 played as away team 
                         awayIndex=j;
-                      console.log('awayTeam ', awayIndex, 'data3', data3[data3.length-1].seasonData[awayIndex], 'fullLineup', fullLineup[1], 'equality', data3[data3.length-1].seasonData[awayIndex].lineup);
-                      if (data3[data3.length-1].seasonData[awayIndex].lineup.length===0) { console.log('line 244, first game of the season', seasonData[awayIndex]);
+                        console.log('awayTeam ', awayIndex, 'data3', data3[data3.length-1].seasonData[awayIndex], 'fullLineup', fullLineup[1], 'equality', data3[data3.length-1].seasonData[awayIndex].lineup);
+                        if (data3[data3.length-1].seasonData[awayIndex].lineup.length===0) { console.log('line 244, first game of the season', seasonData[awayIndex]);
                         for (k=0;k<fullLineup[1].length;k++) {seasonData[awayIndex].lineup.push(fullLineup[1][k])}}
                         else if (data3[data3.length-1].seasonData[awayIndex].lineup.length>0) { // this loop runs if this is not first game of the season therefore array has some elements 
                           
@@ -290,21 +290,20 @@ function selectGame() {var inputVal = document.getElementById('datepicker').valu
                             //     sixOnFiveArray.push(fullLineup[1][k].SixOnFive[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].SixOnFive[m])
                             //     overtimeArray.push(fullLineup[1][k].overtime[m]+data3[data3.length-1].seasonData[awayIndex].lineup[l].overtime[m])                                                                
                             //   }
-                            // const seasonDataObject = { playerId: fullLineup[1][k].playerId, teamId: fullLineup[1][k].teamId, position: fullLineup[1][k].position, number: fullLineup[1][k].number, fiveOnFive: fiveOnFiveArray, PP: PPArray, 
-                            //   PK: PKArray, specialTeams: specialTeamsArray, fiveOnSix: fiveOnSixArray, SixOnFive: sixOnFiveArray, overtime: overtimeArray, GP: 1 } //GP means games played
-                            //   seasonData[awayIndex].lineup.push(seasonDataObject);
-                            // // fullLineup[x] format: {playerId: X, teamId: Y, position: Z, number: A, fiveOnFive: [B,C], PP: [D,E], PK: [F,G], specialTeams: [H.I], FiveOnSix: [J,K], SixOnFive: [L,M], overtime: [O,p]}
                           }} 
                           if (tempIndex===0) { console.log('new player');
                             seasonData[awayIndex].lineup.push(fullLineup[1][k])}
-                        } // end k loop for now2
+                        } // end k loop for now
                         
                         for (k=0;k<idArray.length;k++) {if (fullLineupArray.includes(idArray[k])) {}
-                      else {seasonData[awayIndex].lineup.push(data3[data3.length-1].seasonData[awayIndex].lineup[k])}}
+                        else {seasonData[awayIndex].lineup.push(data3[data3.length-1].seasonData[awayIndex].lineup[k])}}
 
                         console.log('fullLineupArray', fullLineupArray, 'idArray', idArray)
-                      console.log(seasonData[awayIndex].lineup)
-                      // for (k=0;k<seasondata[awayIndex].lineup.length;k++) {} to add loop to determine 5 highest goalIndex here
+                        console.log(seasonData[awayIndex].lineup)
+                        goalIndexArray=[[],[]];
+                      for (k=0;k<seasonData[awayIndex].lineup.length;k++) {goalIndexArray[1].push(seasonData[awayIndex].lineup[k].goalIndex)} 
+                      goalIndexArray[1].sort((a,b) => a-b)
+                      console.log(goalIndexArray[1])
                       } // end second condition if
                       }} // end away j loop  
                      } // end else add me statement
